@@ -7,7 +7,7 @@ A game project inspired by the [Sokoban collection](https://en.wikipedia.org/wik
 - This is a python/pygame written project that is available in desktop.
 
 ## To-Do list
-[ ] Make a mobile version using `kivy`
+[x] Make a mobile version using `kivy`
 [ ] Implement Random mode (Shuffled levels)
 [ ] Implement Hardcore mode (If you reset, your back to the start)
 [ ] Implement Re-imagined mode (Base Sokoban with other rules)
