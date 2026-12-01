@@ -7,12 +7,12 @@ A game project inspired by the [Sokoban collection](https://en.wikipedia.org/wik
 - This is a python/pygame written project that is available in desktop.
 
 ## To-Do list
-[x] Make a mobile version using `kivy`
-[ ] Implement Random mode (Shuffled levels)
-[ ] Implement Hardcore mode (If you reset, your back to the start)
-[ ] Implement Re-imagined mode (Base Sokoban with other rules)
-[] Implement Speedrun mode (Classic mode levels + HC levels + Re-imagined levels shuffled with a timer)
-[ ] Make sfx
-[ ] Make better UI
-[ ] Improve the title screen
+- [ ] Make a mobile version using `kivy`
+- [ ] Implement Random mode (Shuffled levels)
+- [ ] Implement Hardcore mode (If you reset, your back to the start)
+- [ ] Implement Re-imagined mode (Base Sokoban with other rules)
+- [ ] Implement Speedrun mode (Classic mode levels + HC levels + Re-imagined levels shuffled with a timer)
+- [ ] Make sfx
+- [ ] Make better UI
+- [ ] Improve the title screen
 
