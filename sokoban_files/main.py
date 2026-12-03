@@ -11,6 +11,11 @@ clock = pygame.time.Clock()
 
 FPS = 60
 
+icon = pygame.image.load(get_asset('icon/sokoban.jpg')).convert_alpha()
+
+pygame.display.set_icon(icon)
+
+pygame.display.set_caption('Sokoban-Remake')
 
 def create_menu_layout(surface):
     width, height = surface.get_size()
