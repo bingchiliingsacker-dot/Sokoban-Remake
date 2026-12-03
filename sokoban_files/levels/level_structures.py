@@ -1,5 +1,7 @@
 from src.constants import *
 
+# Ohhh tensors, I'm ready for AI now!
+
 # original copy, used for undoing failed attempts
 LEVELS_ORG = [
     # Level 1 - Teaches the simple mechanics of the game
